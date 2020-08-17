@@ -8,6 +8,10 @@
 |List by starting letter group|/demos/list.php?groupname=N&source=groupname||
 |List by year|/demos/list.php?year=2020&source=year||
 |List by search|/demos/list.php?search=search&source=search||
+|Latest Demos|/demos/list.php?source=latest||
+|Top Downloaded|/demos/list.php?source=topdownloaded||
+|Top Voted|http://c64.ch/demos/list.php?source=toprated||
+
 
 *) Lists Paginated= &page=1&pagesize=10
 
@@ -17,6 +21,7 @@
 |Programming|/programming/index.php   |   | 
 |Guestbook|/guestbook/   |   |
 |Links|/links/   |   |
+|Parties|/demos/parties.php||
 |Contact|/contact/||
 |About|/about/||
 |Register|/register/||
