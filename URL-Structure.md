@@ -1,16 +1,16 @@
 |Page|Old|New|
 |---|---|---|
-|Demos main|/demos/||
-|Demo detail|/demos/realdetail.php?id=1||
-|Download|/demos/download.php?id=1||
-|List by group|/demos/list.php?group=6&source=group||
-|List by starting letter|/demos/list.php?demoname=J&source=demoname||
-|List by starting letter group|/demos/list.php?groupname=N&source=groupname||
-|List by year|/demos/list.php?year=2020&source=year||
-|List by search|/demos/list.php?search=search&source=search||
-|Latest Demos|/demos/list.php?source=latest||
-|Top Downloaded|/demos/list.php?source=topdownloaded||
-|Top Voted|/demos/list.php?source=toprated||
+|Demos main|/demos/|/productions/demos --> /demos/|
+|Demo detail|/demos/realdetail.php?id=1|/productions/{id}/{name} --> /demos/{id}/{name}|
+|Download|/demos/download.php?id=1| thru LegacyDownload|
+|List by group|/demos/list.php?group=6&source=group|/groups/{id}/{name}|
+|List by starting letter|/demos/list.php?demoname=J&source=demoname|/productions/demos/namestart/{letter}|
+|List by starting letter group|/demos/list.php?groupname=N&source=groupname|/productions/demos/groupstart/{letter}|
+|List by year|/demos/list.php?year=2020&source=year|/year/{year}|
+|List by search|/demos/list.php?search=search&source=search|/search/?search={search}|
+|Latest Demos|/demos/list.php?source=latest|/productions/demos/latestadded|
+|Top Downloaded|/demos/list.php?source=topdownloaded|/productions/demos/topdownloaded|
+|Top Voted|/demos/list.php?source=toprated|/productions/demos/toprated|
 
 
 *) Lists Paginated= &page=1&pagesize=10
