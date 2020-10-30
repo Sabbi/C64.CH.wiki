@@ -18,14 +18,14 @@
 |Page|Old|New|
 |---|---|---|
 |Tools and Emus|/tools/|   |
-|Programming|/programming/index.php   |   | 
-|Guestbook|/guestbook/   |   |
-|Links|/links/   |   |
+|Programming|/programming/index.php   | /programming  | 
+|Guestbook|/guestbook/   |/guestbook   |
+|Links|/links/   | /links  |
 |Parties|/demos/parties.php||
-|Contact|/contact/||
-|About|/about/||
-|Register|/register/||
-|Forgot Password|/register/lostpw.php||
+|Contact|/contact||
+|About|/about/|/help/about|
+|Register|/register/|/account/register|
+|Forgot Password|/register/lostpw.php|/account/forgotpassword|
 |Control Center|/user/default.php||
 |Edit Profile|/user/profile.php|
 |Personal Top Demo List|/user/personal.php||
