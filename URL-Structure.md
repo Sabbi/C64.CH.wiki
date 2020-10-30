@@ -21,13 +21,13 @@
 |Programming|/programming/index.php   | /programming  | 
 |Guestbook|/guestbook/   |/guestbook   |
 |Links|/links/   | /links  |
-|Parties|/demos/parties.php||
+|Parties|/demos/parties.php|/parties|
 |Contact|/contact||
 |About|/about/|/help/about|
 |Register|/register/|/account/register|
 |Forgot Password|/register/lostpw.php|/account/forgotpassword|
-|Control Center|/user/default.php||
-|Edit Profile|/user/profile.php|
-|Personal Top Demo List|/user/personal.php||
-|Change Password|/user/changepw.php||
-|Change Email|/user/changeemail.php||
+|Control Center|/user/default.php|/account|
+|Edit Profile|/user/profile.php|/account/publicprofile|
+|Personal Top Demo List|/user/personal.php|/favorites/{userId}|
+|Change Password|/user/changepw.php|/account/password|
+|Change Email|/user/changeemail.php|/account|
