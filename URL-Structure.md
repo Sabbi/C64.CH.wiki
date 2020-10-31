@@ -1,7 +1,7 @@
 |Page|Old|New|
 |---|---|---|
-|Demos main|/demos/|/productions/demos --> /demos/|
-|Demo detail|/demos/realdetail.php?id=1|/productions/{id}/{name} --> /demos/{id}/{name}|
+|Demos main|/demos/|/productions/demos |
+|Demo detail|/demos/realdetail.php?id=1|/productions/{id}/{name} |
 |Download|/demos/download.php?id=1| thru LegacyDownload|
 |List by group|/demos/list.php?group=6&source=group|/groups/{id}/{name}|
 |List by starting letter|/demos/list.php?demoname=J&source=demoname|/productions/demos/namestart/{letter}|
