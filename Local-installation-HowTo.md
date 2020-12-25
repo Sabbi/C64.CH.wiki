@@ -1,4 +1,4 @@
-### Prerequisites (Windows)
+## Prerequisites (Windows)
 
 - Access to a MySql 8.0 or compatible server with full access to one (empty) database
 - .NET 5 SDK (https://dotnet.microsoft.com/download/dotnet/5.0)
@@ -7,7 +7,7 @@
 	- Web Compiler (by Mads Kristensen)
 	- Bundler & Minifier (by Mads Kristensen)
 
-### Installation (Windows / Visual Studio)
+## Installation (Windows / Visual Studio)
 
 - Clone or fork the repository to a local folder
 - Open C64.sln
@@ -29,7 +29,7 @@
 - Start the project with Ctrl-F5 (without debugging ) or F5 (with debugging). The site should open normally.
 - You will notice that some stats are not updated (ratings, downloads..). This is done automatically in the background. Just reload the page after 1-2 minutes, and everything will be there.
 
-### Notes:
+## Notes:
 
 - Linux is also supported by .NET 5 and the project can also be built on Linux. No docs for this at the moment, sorry.
 - JS/CSS-Files are minified using Web Compiler and Bundler & Minifier. If you update those, please make sure the minified version is updated as well (Enable bundle on build or build manually)
@@ -37,10 +37,10 @@
 
 - Do not insert any private credentials into appsettings.json, as it might be added to your commit. If appsettings.json is updated, please put sample values, and use the real values in your appsettings.Development.json for testing. All appsettings.*.json-files are (.git)ignored.
 
-### Subsequent updates to the database
+## Subsequent updates to the database
 
 Entity Framework Migrations are used, so *normally* you may update your database in Visual Studio directly. Just open the Package Manager Console, select "C64.Data" as the Default Project and type "update database". Besided countries and link-categories no data will be seeded. In the worst case, just drop the schema and recreate it using the Seeder.
 
-### Not working, strange errors?
+## Not working, strange errors?
 
 Contact me @ d@c64.ch
