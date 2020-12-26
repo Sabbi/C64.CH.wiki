@@ -8,7 +8,7 @@ If you wish too add some productions/groups/sceners/parties etc. to the database
 ## Bug / Feature Contributions
 
 
-If you find a bug or have an idea for a feature, please let us know. Best way is to create an issue directly on GitHub: https://github.com/Sabbi/C64/issues, but you may also just write a mail to webmaster@c64.ch.
+If you find a bug or have an idea for a feature, please let us know. Best way is to create an issue directly on GitHub: https://github.com/Sabbi/C64.CH/issues, but you may also just write a mail to webmaster@c64.ch.
 
 ## Source Contributons
 
