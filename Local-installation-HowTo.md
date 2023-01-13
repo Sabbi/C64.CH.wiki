@@ -1,8 +1,8 @@
 ## Prerequisites (Windows)
 
 - Access to a MySql 8.0 or compatible server with full access to one (empty) database
-- .NET 5 SDK (https://dotnet.microsoft.com/download/dotnet/5.0)
-- Visual Studio 2019 (https://visualstudio.microsoft.com/vs/, Community Edition is ok). Other IDEs (f.ex. VS Code) should be ok as well.
+- .NET 6 SDK (https://dotnet.microsoft.com/en-us/download/dotnet/6.0)
+- Visual Studio 2022 (https://visualstudio.microsoft.com/vs/, Community Edition is ok). Other IDEs (f.ex. VS Code) should be ok as well.
 - To edit (and repack) (S)CSS/JS, install these Visual Studio Extensions
 	- Web Compiler (by Mads Kristensen)
 	- Bundler & Minifier (by Mads Kristensen)
